@@ -2,7 +2,7 @@
 
 这是一个整理海角社区油猴脚本安装和使用方法的教程页，适合想在浏览器中增强海角社区使用体验的用户。
 
-*本文持续整理中，最近整理于 2026-06-18。*
+*本文持续整理中，最近整理于 2026-12-30。*
 
 通过酥瓣 SubanScript，可在支持环境中获得页面广告净化、视频解析辅助和播放体验增强等能力。
 
@@ -16,7 +16,7 @@
 
 ## 🚀 安装入口
 
-👉 官方安装页：<https://suban.vip/install>
+👉 官方安装页：[suban.vip/install](https://www.suban.vip/install?utm_source=github&utm_campaign=haijiao-userscript-tutorial)
 
 ## 🎁 新用户试用
 
@@ -24,6 +24,6 @@
 
 ## 💬 使用帮助
 
-安装失败、脚本不显示、播放异常，可联系 TG 客服：
+安装失败、脚本不显示、播放异常，先看官方频道的维护公告：
 
-👉 <https://t.me/suban_support>
+👉 酥瓣官方频道 [suban.vip/channel](https://www.suban.vip/channel)
